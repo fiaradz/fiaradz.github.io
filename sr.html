@@ -222,7 +222,7 @@ q('dialog button').onclick=()=>d.close();d.onclick=e=>{const r=d.getBoundingClie
 for(const ev of ['dragstart','contextmenu'])document.addEventListener(ev,e=>{if(e.target.closest('img,video,.film'))e.preventDefault()})
 
 document.querySelectorAll('[data-open]').forEach(btn=>btn.onclick=()=>{
- if(btn.dataset.open==='Reel'){pic.hidden=true;f.hidden=false;f.poster='Scarlet.jpg';f.src='Reel.mp4?v=original15';const info=q('dialog>div:not(.frame)'),title=document.createElement('h2');title.textContent=btn.textContent;info.replaceChildren(title,q('#reelCredit').content.cloneNode(true));d.setAttribute('aria-label',btn.textContent);d.showModal();d.scrollTop=0;f.play().catch(()=>{})}
+ if(btn.dataset.open==='Reel'){pic.hidden=true;f.hidden=false;f.poster='Scarlet.jpg';f.src='Reel.mp4?v=beat15';const info=q('dialog>div:not(.frame)'),title=document.createElement('h2');title.textContent=btn.textContent;info.replaceChildren(title,q('#reelCredit').content.cloneNode(true));d.setAttribute('aria-label',btn.textContent);d.showModal();d.scrollTop=0;f.play().catch(()=>{})}
  else q('[data-film="'+btn.dataset.open+'"]').click()
 });
 document.querySelectorAll('[data-shot]').forEach(btn=>btn.onclick=()=>{
